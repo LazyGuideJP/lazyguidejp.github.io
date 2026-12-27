@@ -96,7 +96,7 @@ Minor updates; update only if you like
 
 **2025-03-28**
 
-- Lazy Guide: Gray stuff clean up
+- Lazy Guide: Stuff clean up
 	- I moved, so I cleaned up to avoid issue
 
 **2025-03-22**
