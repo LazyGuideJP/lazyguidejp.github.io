@@ -95,7 +95,7 @@ Minor updates; update only if you like
 ### March
 
 **2025-03-28**
-t
+
 - Lazy Guide: Stuff clean up
 	- I moved, so I cleaned up to avoid issue
 
